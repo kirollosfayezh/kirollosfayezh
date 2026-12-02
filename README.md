@@ -94,7 +94,7 @@ I have 2+ years of full-time experience and have done freelance work since 2022.
 
 - Lead a team of 3 developers (1 full stack, 2 mobile): plan sprints and review pull requests.
 - Restaurant ERP with purchase orders, inventory, sales, ordering websites, and mobile apps with online payment.
-  Used by two restaurant brands, one with 34 branches.
+  Includes the full delivery cycle with live driver tracking. Used by two restaurant brands, one with 34 branches.
 - Distribution system for a large beverage manufacturer, covering production, warehouse, and 50+ field sales reps.
 - Edu Band: cashless school payments with student wallets and device-based attendance, running in 4+ schools.
 
