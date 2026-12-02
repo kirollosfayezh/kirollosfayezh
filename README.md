@@ -1,67 +1,140 @@
-## Hi, I'm Kirollos Fayez 👋
+<p align="center">
+  <img src="assets/banner.png" alt="Kirollos Fayez, Full Stack Developer" width="100%">
+</p>
 
-**Full-Stack Developer** in Cairo, Egypt. I build multi-tenant SaaS platforms, REST/real-time APIs and the
-web and mobile apps on top of them, with **TypeScript, Node.js, React/Next.js, MongoDB, PostgreSQL and
-Firebase**. I've also connected IoT hardware to the cloud in production.
+<h1 align="center">Kirollos Fayez</h1>
 
-- 💼 Full-Stack Developer at **Payband Solutions**
-- 🚀 Founder of **[KF Tech Solutions](https://kftechsolutions.dev)**, a software studio for web, mobile and AI automation
-- 🌍 Open to full-time, remote roles with international teams
+<p align="center">
+  <b>Full Stack Developer</b> · Cairo, Egypt<br>
+  Node.js · TypeScript · Python · React / Next.js · PostgreSQL · MongoDB · IoT
+</p>
+
+<p align="center">
+  <a href="mailto:kirollos.fayez.h@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/kirollos-fayez-65a33931a">LinkedIn</a> ·
+  <a href="https://kftechsolutions.dev">KF Tech Solutions</a>
+</p>
 
 ---
 
-### Featured projects
+## About
 
-| Project | What it shows | Stack |
+I build web, mobile, and IoT systems, from the database and API to the dashboard and the app.
+I have 2+ years of full-time experience and have done freelance work since 2022.
+
+- Full Stack Developer at **Payband Solutions**, where I lead a team of 3 developers.
+- I run **[KF Tech Solutions](https://kftechsolutions.dev)**, my freelance brand for client websites, dashboards, and apps.
+- I have connected IoT hardware to the cloud in production, monitoring 500+ devices.
+
+---
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kirollosfayezh/tabla-qr-menu-saas">
+        <img src="assets/tabla.png" alt="Tabla QR menu SaaS" width="100%">
+      </a>
+      <h3><a href="https://github.com/kirollosfayezh/tabla-qr-menu-saas">Tabla, QR menu SaaS</a></h3>
+      Multi-tenant SaaS for restaurants: bilingual (English/Arabic) menus behind a QR code, orders over WhatsApp,
+      and Paymob payments with HMAC-verified webhooks.<br><br>
+      <b>Stack:</b> Next.js, TypeScript, Prisma, PostgreSQL, NextAuth, Zod, Vitest
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://generator-system.web.app">
+        <img src="assets/gentrack.png" alt="GenTrack dashboard screenshot" width="100%">
+      </a>
+      <h3><a href="https://generator-system.web.app">GenTrack, generator fleet management</a></h3>
+      SaaS for generator rental companies in Egypt. Custom hardware monitors 500+ generators at remote sites
+      and flags fuel theft automatically. Built alone: hardware, backend, dashboard, and mobile app.<br><br>
+      <b>Stack:</b> Node.js, Firebase, React / Next.js, Raspberry Pi<br>
+      <i>Private repository. The link opens the live product.</i>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://kftechsolutions.dev">
+        <img src="assets/kf-site.png" alt="KF Tech Solutions website screenshot" width="100%">
+      </a>
+      <h3><a href="https://github.com/kirollosfayezh/kf_site">KF Tech Solutions, website</a></h3>
+      Prerendered site in four languages (English, Arabic, German, French) with right-to-left support,
+      CSS-only 3D effects, and SEO managed from the CMS.
+      <a href="https://kftechsolutions.dev">Live site</a><br><br>
+      <b>Stack:</b> React, Vite, TypeScript
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/kirollosfayezh/kf_dashboard">
+        <img src="assets/kf-dashboard.png" alt="KF Tech Solutions dashboard screenshot" width="100%">
+      </a>
+      <h3><a href="https://github.com/kirollosfayezh/kf_dashboard">KF Tech Solutions, dashboard and API</a></h3>
+      Admin CMS and CRM for the site: content, SEO, leads, and a live chat inbox. The
+      <a href="https://github.com/kirollosfayezh/kf_backend">API</a> uses a route, service, and repository
+      structure with JWT auth, role-based access, and Socket.io chat.<br><br>
+      <b>Stack:</b> React, TanStack Router, Express, MongoDB, Socket.io, TypeScript
+    </td>
+  </tr>
+</table>
+
+### Client work
+
+| Project | What I built | Link |
 |---|---|---|
-| **[Tabla — QR menu SaaS](https://github.com/kirollosfayezh/tabla-qr-menu-saas)** | Multi-tenant restaurant SaaS: layered architecture (DTO → service → repository), server-side price validation, Paymob payments with HMAC verification, rate limiting, EN/AR | Next.js · Prisma · PostgreSQL · NextAuth · Zod |
-| **[KF Tech Solutions — backend](https://github.com/kirollosfayezh/kf_backend)** | Production API for my company: JWT auth, RBAC, CMS content, leads, live chat over Socket.io | Express · MongoDB · Socket.io · TypeScript |
-| **[KF Tech Solutions — website](https://github.com/kirollosfayezh/kf_site)** · [live](https://kftechsolutions.dev) | Fully prerendered 4-language site (EN/AR/DE/FR, RTL) with a hand-written WebGL hero and SEO from the CMS | React · Vite · WebGL · TypeScript |
-| **[KF Tech Solutions — dashboard](https://github.com/kirollosfayezh/kf_dashboard)** | Admin CMS for the site: content, SEO overrides, leads and chat inbox | React · TanStack Router · TypeScript |
-| **[GenTrack ERP](https://github.com/kirollosfayezh/gentrack-erp)** | Generator-rental ERP with real-time IoT telemetry: device ingest API, alarm decoding, role-based multi-tenant security rules | Next.js · Firebase · Cloud Functions |
-| **[Solana Red Sea](https://github.com/kirollosfayezh/solana-red-sea-real-estate)** · [live](https://solana-redsea.com) | Real-estate website for a client in Hurghada: validated booking API, structured data, performance-first | Next.js · TypeScript · Resend |
+| Solana Red Sea | Real estate website with a validated booking API and structured data for SEO | [solana-redsea.com](https://solana-redsea.com) |
+| Horus Mental Health | Multi-page clinic website with dynamic service pages and a contact form | [horus-mentalh.com](https://horus-mentalh.com) |
+| Alkhameesi | English/Arabic website for a vegetable producer and exporter | [alkhameesi.com](https://alkhameesi.com) |
+| Al Tayib Tow | Landing page with a 90+ Lighthouse score | [altayibtow.com](https://altayibtow.com) |
+| Pallet Accounting System | Arabic accounting web app for a pallet manufacturer, in daily use | Private |
 
 ---
 
-### Experience
+## Experience
 
-**Full-Stack Developer — Payband Solutions** · Cairo · *May 2026 – Present*
-- Build a multi-tenant restaurant ordering platform end to end: a TypeScript/Express/MongoDB backend with Redis,
-  React admin console and dashboards, the customer website, and Flutter POS and driver apps.
-- Develop backends and mobile apps for several client platforms, including a real-time task-management
-  system on Socket.io.
+**Full Stack Developer, Payband Solutions** · Cairo · Jul 2026 – Present
 
-**Founder & Full-Stack Developer — KF Tech Solutions** · Cairo · *Freelance since 2022*
-- Design, build and run client websites and systems (real estate, healthcare, export, automotive services)
-  plus the company's own platform: site, API and CMS.
+- Lead a team of 3 developers (1 full stack, 2 mobile): plan sprints and review pull requests.
+- Restaurant ERP with purchase orders, inventory, sales, ordering websites, and mobile apps with online payment.
+  Used by two restaurant brands, one with 34 branches.
+- Distribution system for a large beverage manufacturer, covering production, warehouse, and 50+ field sales reps.
+- Edu Band: cashless school payments with student wallets and device-based attendance, running in 4+ schools.
 
-**Full-Stack & IoT Developer — NEBU Systems Smart Solutions** · Cairo · *Nov 2024 – Apr 2026*
-- Built a Node.js + Firebase Cloud Functions backend that processes real-time data from **500+ IoT devices**.
-- Shipped **15+ REST endpoints** with JWT auth and RBAC for 3 client apps (web, iOS, Android).
-- Integrated Egypt's **ETA e-Receipt** system, processing **1,000+ compliant invoices** with automated validation.
-- Cut Cloud Function execution time by **~40%** through async optimisation and query batching.
-- Connected Raspberry Pi devices across remote sites with real-time cloud sync over WebSocket.
+**Full Stack and IoT Developer, NEBU Systems Smart Solutions** · Cairo · Nov 2024 – Jun 2026
 
----
+- Built a Node.js and Firebase Cloud Functions backend handling real-time data from 500+ IoT devices.
+- Built 15+ REST APIs with JWT and role-based access for web, iOS, and Android apps.
+- Integrated the Egypt ETA e-Receipt system and processed 1,000+ invoices through it.
+- Cut Cloud Function execution time by about 40% with query batching and connection pooling.
 
-### Tech
+**Freelance Full Stack and IoT Developer, KF Tech Solutions** · Part-time · 2022 – Present
 
-**Languages:** TypeScript, JavaScript, Dart, Python, SQL
-**Backend:** Node.js, Express, REST, Socket.io / WebSocket, Firebase Cloud Functions, Prisma
-**Frontend:** React, Next.js, Vite, Tailwind CSS, WebGL
-**Mobile:** Flutter
-**Data:** MongoDB, PostgreSQL, Firestore, Redis, MySQL / SQL Server
-**Tooling:** Git, GitHub Actions, Docker, Vitest, Postman, Vercel, Render, Cloudflare
+- Build and run GenTrack, plus websites, admin dashboards, and mobile apps for clients.
 
 ---
 
-### Education
+## Skills
 
-**B.Sc. Computer Science (Information Systems)** — Helwan University, 2020–2024
+| Area | Tools |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, SQL, Dart |
+| Backend | Node.js, Express, REST APIs, Socket.io / WebSocket, Firebase Cloud Functions, Prisma |
+| Frontend | React, Next.js, Vite, Tailwind CSS |
+| Mobile | Flutter, React Native |
+| Databases | PostgreSQL, MongoDB, Firestore, Redis, MySQL, SQL Server |
+| Cloud and DevOps | AWS (EC2, S3), Docker, GitHub Actions, Vercel, Render, Cloudflare, Grafana |
+| Testing | Vitest, Postman |
+| IoT | Raspberry Pi, real-time telemetry, remote device management |
+
+---
+
+## Education
+
+**B.Sc. Computer Science (Information Systems)**, Helwan University, 2020 – 2024<br>
 Graduation project: AI-based bone fracture detection.
 
 ---
 
-📫 [kirollos.fayez.h@gmail.com](mailto:kirollos.fayez.h@gmail.com) ·
-[LinkedIn](https://linkedin.com/in/kirollos-fayez-65a33931a) ·
-[kftechsolutions.dev](https://kftechsolutions.dev)
+<p align="center">
+  <a href="mailto:kirollos.fayez.h@gmail.com">kirollos.fayez.h@gmail.com</a> ·
+  <a href="https://linkedin.com/in/kirollos-fayez-65a33931a">LinkedIn</a> ·
+  <a href="https://kftechsolutions.dev">kftechsolutions.dev</a>
+</p>
